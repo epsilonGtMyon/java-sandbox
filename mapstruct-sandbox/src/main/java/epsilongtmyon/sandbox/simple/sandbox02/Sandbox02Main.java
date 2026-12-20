@@ -15,6 +15,9 @@ import epsilongtmyon.sandbox.simple.sandbox02.case3.Sandbox02Case3Mapper1;
 import epsilongtmyon.sandbox.simple.sandbox02.case3.Sandbox02Case3Mapper2;
 import epsilongtmyon.sandbox.simple.sandbox02.case3.dto.Sandbox02Case3FromDto;
 import epsilongtmyon.sandbox.simple.sandbox02.case3.dto.Sandbox02Case3ToDto;
+import epsilongtmyon.sandbox.simple.sandbox02.case4.Sandbox02Case4Mapper;
+import epsilongtmyon.sandbox.simple.sandbox02.case4.dto.Sandbox02Case4FromDto;
+import epsilongtmyon.sandbox.simple.sandbox02.case4.dto.Sandbox02Case4ToDto;
 
 public class Sandbox02Main {
 
@@ -24,9 +27,13 @@ public class Sandbox02Main {
 
 		main.case1Start1();
 		main.case1Start2();
+		
 		main.case2Start1();
 		main.case2Start2();
+		
 		main.case3Start1();
+		
+		main.case4Start1();
 	}
 
 	private void case1Start1() {
@@ -90,6 +97,18 @@ public class Sandbox02Main {
 
 		Sandbox02Case3ToDto to2 = Sandbox02Case3Mapper2.INSTANCE.fromTo(from);
 		System.out.println(to2);
+	}
+
+
+	private void case4Start1() {
+		Sandbox02Case4FromDto from = new Sandbox02Case4FromDto();
+		from.setDateValue01(new Date());
+		from.setDateValue02(new Date());
+		from.setDateValue03(new Date());
+		from.setDateValue04(new Date());
+
+		Sandbox02Case4ToDto to = Sandbox02Case4Mapper.INSTANCE.fromTo(from);
+		System.out.println(to);
 	}
 
 }
