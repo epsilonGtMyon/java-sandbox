@@ -10,7 +10,7 @@ import epsilongtmyon.sandbox.simple.sandbox01.dto.Sandbox01DtoB;
 @Mapper
 public interface Sandbox01Mapper {
 
-	public static final Sandbox01Mapper INSTANCE = Mappers.getMapper(Sandbox01Mapper.class);
+	Sandbox01Mapper INSTANCE = Mappers.getMapper(Sandbox01Mapper.class);
 
 	/**
 	 * 同じオブジェクト

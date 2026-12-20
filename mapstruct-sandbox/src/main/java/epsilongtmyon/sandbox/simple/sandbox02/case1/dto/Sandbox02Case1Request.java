@@ -1,4 +1,4 @@
-package epsilongtmyon.sandbox.simple.sandbox02.dto.case1;
+package epsilongtmyon.sandbox.simple.sandbox02.case1.dto;
 
 public class Sandbox02Case1Request {
 
